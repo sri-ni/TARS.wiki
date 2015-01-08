@@ -1,3 +1,3 @@
 Welcome to the TARS wiki!
 
-Track, Analyze
+Track, Analyze, Report
